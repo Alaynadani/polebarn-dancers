@@ -1,0 +1,556 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Where We&#39;re Dancing Next — Dance Calendar | Polebarn Line Dancers</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-cream': '#F7F0E6',
+        'chocolate-brown': '#493326',
+        'dusty-turquoise': '#4C9294',
+        'burnt-orange': '#C46C42',
+        'denim-blue': '#426782',
+        'sand-light': '#F0E7D8',
+        'sand-border': '#E2D3BE',
+        'light-primary': '#493326',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#4C9294',
+        'light-on-secondary': '#202020',
+        'light-tertiary': '#C46C42',
+        'light-on-tertiary': '#1C1C1C',
+        'light-surface': '#F7F0E6',
+        'light-on-surface': '#493326',
+        'light-surface-variant': '#EFE5D5',
+        'light-on-surface-variant': '#6B5344',
+        'light-outline': '#D8C7B0',
+        'dark-primary': '#E2D3BE',
+        'dark-on-primary': '#2C1E16',
+        'dark-secondary': '#79B3B5',
+        'dark-on-secondary': '#103435',
+        'dark-tertiary': '#E5906A',
+        'dark-on-tertiary': '#3F1B0B',
+        'dark-surface': '#241812',
+        'dark-on-surface': '#F7F0E6',
+        'dark-surface-variant': '#36261E',
+        'dark-on-surface-variant': '#D8C7B0',
+        'dark-outline': '#5E4638',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section-lg': '64px',
+        'section-xl': '96px',
+      },
+      fontFamily: {
+        'display': ['"Rye"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Rye&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="bg-warm-cream text-chocolate-brown antialiased selection:bg-dusty-turquoise selection:text-white">
+
+  <!-- TOP BAR COMMUNITY NOTICE -->
+  <aside aria-label="Community Announcement" class="bg-chocolate-brown text-warm-cream py-2 px-4 border-b border-sand-border/20">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-sand-border text-chocolate-brown text-label-sm font-bold">★</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-warm-cream">Next Social Dance: Friday, Nov 21 at 7:00 PM • Beginners Always Welcome!</span>
+      </div>
+      <a href="https://www.facebook.com/groups/5729733330385282/about" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sand-border hover:text-white transition-colors underline-offset-2 hover:underline">
+        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Join 1,400+ dancers on Facebook</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- STICKY SITE HEADER & NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-warm-cream/95 backdrop-blur-md border-b border-sand-border shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-12 h-12 rounded-xl bg-chocolate-brown text-sand-border flex items-center justify-center border-2 border-sand-border shadow-inner group-hover:scale-105 transition-transform">
+          <span class="material-symbols-outlined text-headline-sm text-sand-border">star</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display text-headline-md text-chocolate-brown tracking-wide leading-none">Polebarn</span>
+          <span class="font-body text-label-sm font-semibold tracking-widest uppercase text-chocolate-brown">Line Dancers</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-1 lg:gap-2" aria-label="Main Navigation">
+        <a href="index.html" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors">Home</a>
+        <a href="index.html#about" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors">About Us</a>
+        <a href="calendar.html" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown bg-sand-border/50 border border-sand-border">Dance Calendar</a>
+        <a href="#" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors">Learn to Dance</a>
+        <a href="index.html#gallery" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors">Gallery</a>
+        <a href="index.html#community" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors">Community</a>
+        <a href="index.html#contact" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors">Contact</a>
+      </nav>
+
+      <!-- Action CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="https://www.facebook.com/groups/5729733330385282/about" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-denim-blue text-white hover:bg-[#345268] active:scale-95 transition-all font-label text-label-sm font-semibold shadow-sm">
+          <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg>
+          <span data-design-text-token="label-sm">Facebook Events</span>
+        </a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" class="md:hidden p-2 rounded-xl border border-sand-border bg-sand-light text-chocolate-brown hover:bg-sand-border transition-colors">
+          <span class="material-symbols-outlined text-headline-sm">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-6 bg-warm-cream border-t border-sand-border space-y-2">
+      <a href="index.html" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light">Home</a>
+      <a href="index.html#about" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light">About Us</a>
+      <a href="calendar.html" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-semibold bg-sand-border/40 text-chocolate-brown">Dance Calendar</a>
+      <a href="#" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light">Learn to Line Dance</a>
+      <a href="index.html#gallery" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light">Photo &amp; Video Gallery</a>
+      <a href="index.html#community" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light">Community</a>
+      <a href="index.html#contact" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light">Contact Us</a>
+    </div>
+  </header>
+
+  <main class="py-12 sm:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Page Title & Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-sand-border">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-chocolate-brown text-warm-cream text-label-sm font-bold uppercase tracking-wider mb-2">
+            <span>★</span><span>Schedule of Events</span><span>★</span>
+          </div>
+          <h1 class="font-display text-display-lg text-chocolate-brown">
+            Where We&#39;re Dancing Next
+          </h1>
+          <p class="font-body text-body-md text-chocolate-brown mt-2 max-w-2xl">
+            Join us for weekly line dancing socials, beginner skill workshops, and seasonal barn blowouts. No partner required, walk-ins always welcome!
+          </p>
+        </div>
+
+        <!-- View Switcher (List vs Calendar Grid) -->
+        <div class="flex items-center gap-3">
+          <div class="inline-flex p-1 bg-sand-light border border-sand-border rounded-xl shadow-inner">
+            <button id="view-list-btn" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg font-label text-label-sm font-semibold bg-white text-chocolate-brown shadow-sm transition-all">
+              <span class="material-symbols-outlined text-body-md text-dusty-turquoise">format_list_bulleted</span>
+              <span data-design-text-token="label-sm">List View</span>
+            </button>
+            <button id="view-grid-btn" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg font-label text-label-sm font-semibold text-chocolate-brown hover:text-chocolate-brown transition-all">
+              <span class="material-symbols-outlined text-body-md">calendar_month</span>
+              <span data-design-text-token="label-sm">Calendar Grid</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filters & Month Navigation Bar -->
+      <div class="py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        
+        <!-- Month Selector -->
+        <div class="flex items-center gap-3">
+          <span class="font-display text-headline-md text-chocolate-brown">November / December 2026</span>
+          <span class="px-3 py-1 rounded-full text-label-sm font-bold bg-chocolate-brown text-warm-cream">Fall Season</span>
+        </div>
+
+        <!-- Level Filter Chips -->
+        <div class="flex items-center gap-2 flex-wrap">
+          <span class="font-label text-label-sm font-bold text-chocolate-brown mr-1">Filter by:</span>
+          <button class="px-3.5 py-1.5 rounded-full font-label text-label-sm font-semibold bg-chocolate-brown text-white">All Levels</button>
+          <button class="px-3.5 py-1.5 rounded-full font-label text-label-sm font-semibold bg-sand-light border border-sand-border text-chocolate-brown hover:bg-sand-border">Beginner Only</button>
+          <button class="px-3.5 py-1.5 rounded-full font-label text-label-sm font-semibold bg-sand-light border border-sand-border text-chocolate-brown hover:bg-sand-border">Social Dances</button>
+        </div>
+
+      </div>
+
+      <!-- VIEW 1: INTERACTIVE LIST VIEW (Default) -->
+      <div id="calendar-list-view" class="space-y-6">
+        
+        <!-- Event Row 1 -->
+        <article class="bg-sand-light border border-sand-border rounded-2xl p-6 shadow-sm hover:shadow-md transition-all">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            
+            <div class="lg:col-span-4 flex items-center gap-4">
+              <div class="w-16 h-16 rounded-2xl bg-chocolate-brown text-warm-cream flex flex-col items-center justify-center text-center shrink-0 border border-sand-border">
+                <span class="font-display text-label-sm uppercase tracking-wider text-sand-border font-bold">FRI</span>
+                <span class="font-display text-headline-md leading-none text-white">21</span>
+                <span class="font-label text-label-sm text-sand-border font-semibold">NOV</span>
+              </div>
+              <div class="min-w-0">
+                <span class="inline-block px-2.5 py-0.5 rounded-full font-label text-label-sm font-bold bg-chocolate-brown text-white mb-1">
+                  All Levels Welcome
+                </span>
+                <h2 class="font-headline text-headline-sm font-bold text-chocolate-brown">Friday Barn Stomp Social</h2>
+                <span class="font-body text-body-sm text-chocolate-brown font-medium block">7:00 PM – 10:30 PM (Lessons at 7:15 PM)</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 space-y-1.5">
+              <div class="flex items-center gap-2 font-label text-body-sm text-chocolate-brown font-semibold">
+                <span class="material-symbols-outlined text-dusty-turquoise text-body-md">location_on</span>
+                <span>The Big Red Polebarn, 4420 Country Trail Road</span>
+              </div>
+              <p class="font-body text-body-sm text-chocolate-brown leading-relaxed">
+                Our flagship weekly community dance! We open with two beginner-friendly line dances, followed by open country dancing and cider refreshments.
+              </p>
+            </div>
+
+            <div class="lg:col-span-3 flex flex-col sm:flex-row lg:flex-col sm:items-center lg:items-end justify-between gap-3 pt-4 lg:pt-0 border-t lg:border-t-0 border-sand-border">
+              <div class="text-left lg:text-right">
+                <span class="font-display text-headline-sm text-chocolate-brown font-bold">$10 Entry</span>
+                <span class="block font-body text-body-sm text-chocolate-brown">Pay at door (Cash, Card, Venmo)</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-warm-cream border border-sand-border text-chocolate-brown font-label text-label-sm font-semibold hover:bg-sand-border transition-colors">
+                  <span class="material-symbols-outlined text-body-sm text-dusty-turquoise">directions</span>
+                  <span data-design-text-token="label-sm">Get Directions</span>
+                </a>
+                <a href="https://www.facebook.com/groups/5729733330385282/about" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-denim-blue text-white font-label text-label-sm font-semibold hover:bg-[#345268] transition-colors">
+                  <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg>
+                  <span data-design-text-token="label-sm">RSVP</span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </article>
+
+        <!-- Event Row 2 -->
+        <article class="bg-sand-light border border-sand-border rounded-2xl p-6 shadow-sm hover:shadow-md transition-all">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            
+            <div class="lg:col-span-4 flex items-center gap-4">
+              <div class="w-16 h-16 rounded-2xl bg-chocolate-brown text-warm-cream flex flex-col items-center justify-center text-center shrink-0 border border-sand-border">
+                <span class="font-display text-label-sm uppercase tracking-wider text-sand-border font-bold">TUE</span>
+                <span class="font-display text-headline-md leading-none text-white">25</span>
+                <span class="font-label text-label-sm text-sand-border font-semibold">NOV</span>
+              </div>
+              <div class="min-w-0">
+                <span class="inline-block px-2.5 py-0.5 rounded-full font-label text-label-sm font-bold bg-chocolate-brown text-white mb-1">
+                  Absolute Beginners
+                </span>
+                <h2 class="font-headline text-headline-sm font-bold text-chocolate-brown">Beginner Skills Workshop</h2>
+                <span class="font-body text-body-sm text-chocolate-brown font-medium block">6:30 PM – 8:00 PM (90 Min Intensive)</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 space-y-1.5">
+              <div class="flex items-center gap-2 font-label text-body-sm text-chocolate-brown font-semibold">
+                <span class="material-symbols-outlined text-dusty-turquoise text-body-md">location_on</span>
+                <span>The Big Red Polebarn Annex, 4420 Country Trail</span>
+              </div>
+              <p class="font-body text-body-sm text-chocolate-brown leading-relaxed">
+                Zero intimidation! Slow step breakdown for the grapevine, triple step, jazz box, and quarter turns. Dance with total confidence!
+              </p>
+            </div>
+
+            <div class="lg:col-span-3 flex flex-col sm:flex-row lg:flex-col sm:items-center lg:items-end justify-between gap-3 pt-4 lg:pt-0 border-t lg:border-t-0 border-sand-border">
+              <div class="text-left lg:text-right">
+                <span class="font-display text-headline-sm text-chocolate-brown font-bold">$8 per Dancer</span>
+                <span class="block font-body text-body-sm text-chocolate-brown">Step sheet handout included</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-warm-cream border border-sand-border text-chocolate-brown font-label text-label-sm font-semibold hover:bg-sand-border transition-colors">
+                  <span class="material-symbols-outlined text-body-sm text-dusty-turquoise">directions</span>
+                  <span data-design-text-token="label-sm">Get Directions</span>
+                </a>
+                <a href="https://www.facebook.com/groups/5729733330385282/about" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-denim-blue text-white font-label text-label-sm font-semibold hover:bg-[#345268] transition-colors">
+                  <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg>
+                  <span data-design-text-token="label-sm">RSVP</span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </article>
+
+        <!-- Event Row 3 -->
+        <article class="bg-sand-light border border-sand-border rounded-2xl p-6 shadow-sm hover:shadow-md transition-all">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            
+            <div class="lg:col-span-4 flex items-center gap-4">
+              <div class="w-16 h-16 rounded-2xl bg-chocolate-brown text-warm-cream flex flex-col items-center justify-center text-center shrink-0 border border-sand-border">
+                <span class="font-display text-label-sm uppercase tracking-wider text-sand-border font-bold">SAT</span>
+                <span class="font-display text-headline-md leading-none text-white">29</span>
+                <span class="font-label text-label-sm text-sand-border font-semibold">NOV</span>
+              </div>
+              <div class="min-w-0">
+                <span class="inline-block px-2.5 py-0.5 rounded-full font-label text-label-sm font-bold bg-chocolate-brown text-white mb-1">
+                  Community Gathering
+                </span>
+                <h2 class="font-headline text-headline-sm font-bold text-chocolate-brown">Country Classics Potluck</h2>
+                <span class="font-body text-body-sm text-chocolate-brown font-medium block">6:00 PM – 10:30 PM (Dinner &amp; Dance)</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 space-y-1.5">
+              <div class="flex items-center gap-2 font-label text-body-sm text-chocolate-brown font-semibold">
+                <span class="material-symbols-outlined text-dusty-turquoise text-body-md">location_on</span>
+                <span>The Big Red Polebarn Main Hall</span>
+              </div>
+              <p class="font-body text-body-sm text-chocolate-brown leading-relaxed">
+                Bring a family side dish or dessert to share! Dancing kicks off at 6:45 PM with classic 90s country line dances.
+              </p>
+            </div>
+
+            <div class="lg:col-span-3 flex flex-col sm:flex-row lg:flex-col sm:items-center lg:items-end justify-between gap-3 pt-4 lg:pt-0 border-t lg:border-t-0 border-sand-border">
+              <div class="text-left lg:text-right">
+                <span class="font-display text-headline-sm text-chocolate-brown font-bold">$10 Entry</span>
+                <span class="block font-body text-body-sm text-chocolate-brown">Includes punch, iced tea &amp; tableware</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-warm-cream border border-sand-border text-chocolate-brown font-label text-label-sm font-semibold hover:bg-sand-border transition-colors">
+                  <span class="material-symbols-outlined text-body-sm text-dusty-turquoise">directions</span>
+                  <span data-design-text-token="label-sm">Get Directions</span>
+                </a>
+                <a href="https://www.facebook.com/groups/5729733330385282/about" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-denim-blue text-white font-label text-label-sm font-semibold hover:bg-[#345268] transition-colors">
+                  <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg>
+                  <span data-design-text-token="label-sm">RSVP</span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </article>
+
+        <!-- Event Row 4 -->
+        <article class="bg-sand-light border border-sand-border rounded-2xl p-6 shadow-sm hover:shadow-md transition-all">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            
+            <div class="lg:col-span-4 flex items-center gap-4">
+              <div class="w-16 h-16 rounded-2xl bg-chocolate-brown text-warm-cream flex flex-col items-center justify-center text-center shrink-0 border border-sand-border">
+                <span class="font-display text-label-sm uppercase tracking-wider text-sand-border font-bold">FRI</span>
+                <span class="font-display text-headline-md leading-none text-white">05</span>
+                <span class="font-label text-label-sm text-sand-border font-semibold">DEC</span>
+              </div>
+              <div class="min-w-0">
+                <span class="inline-block px-2.5 py-0.5 rounded-full font-label text-label-sm font-bold bg-chocolate-brown text-white mb-1">
+                  Holiday Special
+                </span>
+                <h2 class="font-headline text-headline-sm font-bold text-chocolate-brown">Christmas Barn Kickoff</h2>
+                <span class="font-body text-body-sm text-chocolate-brown font-medium block">7:00 PM – 11:00 PM</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 space-y-1.5">
+              <div class="flex items-center gap-2 font-label text-body-sm text-chocolate-brown font-semibold">
+                <span class="material-symbols-outlined text-dusty-turquoise text-body-md">location_on</span>
+                <span>The Big Red Polebarn Main Hall</span>
+              </div>
+              <p class="font-body text-body-sm text-chocolate-brown leading-relaxed">
+                Festive lights, western Santa hats, and Christmas country remixes! Special line dance choreography taught for the season.
+              </p>
+            </div>
+
+            <div class="lg:col-span-3 flex flex-col sm:flex-row lg:flex-col sm:items-center lg:items-end justify-between gap-3 pt-4 lg:pt-0 border-t lg:border-t-0 border-sand-border">
+              <div class="text-left lg:text-right">
+                <span class="font-display text-headline-sm text-chocolate-brown font-bold">$12 Entry</span>
+                <span class="block font-body text-body-sm text-chocolate-brown">Benefits Local Community Toy Drive</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-warm-cream border border-sand-border text-chocolate-brown font-label text-label-sm font-semibold hover:bg-sand-border transition-colors">
+                  <span class="material-symbols-outlined text-body-sm text-dusty-turquoise">directions</span>
+                  <span data-design-text-token="label-sm">Get Directions</span>
+                </a>
+                <a href="https://www.facebook.com/groups/5729733330385282/about" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-denim-blue text-white font-label text-label-sm font-semibold hover:bg-[#345268] transition-colors">
+                  <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg>
+                  <span data-design-text-token="label-sm">RSVP</span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </article>
+
+      </div>
+
+      <!-- VIEW 2: INTERACTIVE MONTHLY GRID (Hidden by default, toggled via JS) -->
+      <div id="calendar-grid-view" class="hidden bg-sand-light border border-sand-border rounded-3xl p-6 shadow-sm">
+        
+        <div class="grid grid-cols-7 gap-2 text-center font-display text-body-sm text-chocolate-brown uppercase tracking-wider py-2 mb-2 border-b border-sand-border font-bold">
+          <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+        </div>
+
+        <div class="grid grid-cols-7 gap-2">
+          
+          <!-- Empty Days -->
+          <div class="h-28 rounded-xl bg-warm-cream/50 p-2 text-chocolate-brown/40 font-display text-body-sm">16</div>
+          <div class="h-28 rounded-xl bg-warm-cream/50 p-2 text-chocolate-brown/40 font-display text-body-sm">17</div>
+          <div class="h-28 rounded-xl bg-warm-cream/50 p-2 text-chocolate-brown/40 font-display text-body-sm">18</div>
+          <div class="h-28 rounded-xl bg-warm-cream/50 p-2 text-chocolate-brown/40 font-display text-body-sm">19</div>
+          <div class="h-28 rounded-xl bg-warm-cream/50 p-2 text-chocolate-brown/40 font-display text-body-sm">20</div>
+
+          <!-- Active Fri 21 -->
+          <div class="h-28 rounded-xl bg-warm-cream border-2 border-dusty-turquoise p-2 flex flex-col justify-between shadow-sm">
+            <span class="font-display text-body-sm text-chocolate-brown font-bold">21</span>
+            <div class="bg-chocolate-brown text-white p-1.5 rounded font-label text-label-sm font-semibold leading-tight">
+              Friday Stomp<br>7:00 PM ($10)
+            </div>
+          </div>
+
+          <!-- Sat 22 -->
+          <div class="h-28 rounded-xl bg-warm-cream/50 p-2 text-chocolate-brown/60 font-display text-body-sm">22</div>
+
+          <!-- Row 2 -->
+          <div class="h-28 rounded-xl bg-warm-cream/50 p-2 text-chocolate-brown/60 font-display text-body-sm">23</div>
+          <div class="h-28 rounded-xl bg-warm-cream/50 p-2 text-chocolate-brown/60 font-display text-body-sm">24</div>
+
+          <!-- Tue 25 Workshop -->
+          <div class="h-28 rounded-xl bg-warm-cream border-2 border-burnt-orange p-2 flex flex-col justify-between shadow-sm">
+            <span class="font-display text-body-sm text-chocolate-brown font-bold">25</span>
+            <div class="bg-chocolate-brown text-white p-1.5 rounded font-label text-label-sm font-semibold leading-tight">
+              Beginner Class<br>6:30 PM ($8)
+            </div>
+          </div>
+
+          <div class="h-28 rounded-xl bg-warm-cream/50 p-2 text-chocolate-brown/60 font-display text-body-sm">26</div>
+          <div class="h-28 rounded-xl bg-warm-cream/50 p-2 text-chocolate-brown/60 font-display text-body-sm">27</div>
+          <div class="h-28 rounded-xl bg-warm-cream/50 p-2 text-chocolate-brown/60 font-display text-body-sm">28</div>
+
+          <!-- Sat 29 Potluck -->
+          <div class="h-28 rounded-xl bg-warm-cream border-2 border-denim-blue p-2 flex flex-col justify-between shadow-sm">
+            <span class="font-display text-body-sm text-chocolate-brown font-bold">29</span>
+            <div class="bg-chocolate-brown text-white p-1.5 rounded font-label text-label-sm font-semibold leading-tight">
+              Country Potluck<br>6:00 PM ($10)
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Hall Amenities & FAQ Callout -->
+      <div class="mt-16 bg-gradient-to-r from-warm-cream via-sand-light to-warm-cream border border-sand-border rounded-3xl p-8 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="space-y-2">
+          <h3 class="font-display text-headline-md text-chocolate-brown">Planning to bring a large group or birthday party?</h3>
+          <p class="font-body text-body-md text-chocolate-brown max-w-xl">
+            We love celebrating birthdays, anniversaries, and community gatherings on our dance floor! Let our organizers know in advance so we can save tables for your crew.
+          </p>
+        </div>
+        <a href="index.html#contact" class="px-6 py-3 rounded-full bg-chocolate-brown text-warm-cream hover:bg-[#38261C] transition-all font-label text-label-lg font-semibold whitespace-nowrap">
+          <span data-design-text-token="label-lg">Contact Organizers</span>
+        </a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- SITE FOOTER (Identical Shell Parity) -->
+  <footer class="bg-chocolate-brown text-warm-cream py-14 border-t-4 border-burnt-orange">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+        
+        <div class="space-y-4 md:col-span-2">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-sand-border text-chocolate-brown flex items-center justify-center font-display text-body-lg font-bold">
+              ★
+            </div>
+            <div>
+              <span class="font-display text-headline-sm text-warm-cream tracking-wide block leading-none">Polebarn Line Dancers</span>
+              <span class="font-body text-label-sm tracking-widest uppercase text-sand-border">Country Hall Community</span>
+            </div>
+          </div>
+          <p class="font-body text-body-sm text-warm-cream max-w-sm leading-relaxed">
+            A welcoming, friendly country dance community celebrating line dancing, music, health, and good neighbors. From complete beginners to seasoned boots!
+          </p>
+          <div class="flex items-center gap-3 pt-2">
+            <a href="https://www.facebook.com/groups/5729733330385282/about" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-warm-cream/15 hover:bg-denim-blue flex items-center justify-center transition-colors" aria-label="Facebook Group">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg>
+            </a>
+            <a href="mailto:polebarndancers@gmail.com" class="w-9 h-9 rounded-full bg-warm-cream/15 hover:bg-dusty-turquoise flex items-center justify-center transition-colors" aria-label="Email Us">
+              <span class="material-symbols-outlined text-body-lg">mail</span>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="font-headline text-label-lg font-bold text-sand-border uppercase tracking-wider mb-4">Quick Links</h3>
+          <ul class="space-y-2.5 font-body text-body-sm text-warm-cream">
+            <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+            <li><a href="index.html#about" class="hover:text-white transition-colors">About Our Community</a></li>
+            <li><a href="calendar.html" class="hover:text-white transition-colors">Dance Calendar</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Learn to Dance &amp; Steps</a></li>
+            <li><a href="index.html#gallery" class="hover:text-white transition-colors">Photo &amp; Video Gallery</a></li>
+            <li><a href="index.html#contact" class="hover:text-white transition-colors">Contact Organizers</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-headline text-label-lg font-bold text-sand-border uppercase tracking-wider mb-4">Hall Location</h3>
+          <p class="font-body text-body-sm text-warm-cream leading-relaxed">
+            The Big Red Polebarn<br>
+            4420 Country Trail Road<br>
+            Open Every Tuesday &amp; Friday Night<br>
+            Doors open at 6:00 PM
+          </p>
+          <div class="mt-4 pt-3 border-t border-warm-cream/20 text-label-sm text-warm-cream">
+            Official Facebook Group ID: 5729733330385282
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pt-8 border-t border-warm-cream/20 flex flex-col sm:flex-row items-center justify-between text-label-sm text-warm-cream gap-4">
+        <p>© 2026 Polebarn Line Dancers. All rights reserved. Keep on boot scootin&#39;!</p>
+        <p>Warm country hospitality meets modern farmhouse line dancing.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/site.js"></script>
+
+
+</body></html>
