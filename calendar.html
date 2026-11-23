@@ -119,14 +119,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
       
       <!-- Brand Logo -->
-      <a href="index.html" class="flex items-center gap-3 group">
-        <div class="w-12 h-12 rounded-xl bg-chocolate-brown text-sand-border flex items-center justify-center border-2 border-sand-border shadow-inner group-hover:scale-105 transition-transform">
-          <span class="material-symbols-outlined text-headline-sm text-sand-border">star</span>
-        </div>
-        <div class="flex flex-col">
-          <span class="font-display text-headline-md text-chocolate-brown tracking-wide leading-none">Polebarn</span>
-          <span class="font-body text-label-sm font-semibold tracking-widest uppercase text-chocolate-brown">Line Dancers</span>
-        </div>
+      <a href="index.html" class="flex items-center gap-2 group" aria-label="Polebarn Dancers home">
+        <img src="polebarn-dancers-logo-turquoise.png" alt="The Polebarn Dancers" class="h-14 w-auto max-w-[190px] object-contain group-hover:scale-105 transition-transform">
       </a>
 
       <!-- Desktop Nav -->
@@ -134,10 +128,34 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <a href="index.html" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors">Home</a>
         <a href="index.html#about" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors">About Us</a>
         <a href="calendar.html" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown bg-sand-border/50 border border-sand-border">Dance Calendar</a>
-        <a href="#" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors">Learn to Dance</a>
-        <a href="index.html#gallery" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors">Gallery</a>
-        <a href="index.html#community" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors">Community</a>
-        <a href="index.html#contact" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors">Contact</a>
+
+        <div class="relative group">
+          <button type="button" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors flex items-center gap-1" aria-haspopup="true">
+            Learn to Dance
+            <span class="material-symbols-outlined text-[16px] transition-transform group-hover:rotate-180">expand_more</span>
+          </button>
+          <div class="absolute left-0 top-full pt-2 hidden group-hover:block group-focus-within:block z-50">
+            <div class="w-56 rounded-2xl border border-sand-border bg-warm-cream shadow-xl p-2">
+              <a href="index.html#gallery" class="block px-3 py-2.5 rounded-xl text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Step-by-Step Videos</a>
+              <a href="index.html#gallery" class="block px-3 py-2.5 rounded-xl text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Promo Videos</a>
+              <a href="index.html#step-sheets" class="block px-3 py-2.5 rounded-xl text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Step-by-Step Guide</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative group">
+          <button type="button" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors flex items-center gap-1" aria-haspopup="true">
+            Functions
+            <span class="material-symbols-outlined text-[16px] transition-transform group-hover:rotate-180">expand_more</span>
+          </button>
+          <div class="absolute left-0 top-full pt-2 hidden group-hover:block group-focus-within:block z-50">
+            <div class="w-56 rounded-2xl border border-sand-border bg-warm-cream shadow-xl p-2">
+              <a href="index.html#contact" class="block px-3 py-2.5 rounded-xl text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Corporate Functions</a>
+              <a href="index.html#contact" class="block px-3 py-2.5 rounded-xl text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Private Functions</a>
+              <a href="index.html#contact" class="block px-3 py-2.5 rounded-xl text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Venues</a>
+            </div>
+          </div>
+        </div>
       </nav>
 
       <!-- Action CTA Buttons -->
@@ -155,14 +173,34 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     </div>
 
     <!-- Mobile Nav Dropdown -->
-    <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-6 bg-warm-cream border-t border-sand-border space-y-2">
+    <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-6 bg-warm-cream border-t border-sand-border space-y-1">
       <a href="index.html" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light">Home</a>
       <a href="index.html#about" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light">About Us</a>
       <a href="calendar.html" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-semibold bg-sand-border/40 text-chocolate-brown">Dance Calendar</a>
-      <a href="#" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light">Learn to Line Dance</a>
-      <a href="index.html#gallery" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light">Photo &amp; Video Gallery</a>
-      <a href="index.html#community" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light">Community</a>
-      <a href="index.html#contact" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light">Contact Us</a>
+
+      <details class="rounded-xl">
+        <summary class="list-none cursor-pointer px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light flex items-center justify-between">
+          Learn to Dance
+          <span class="material-symbols-outlined text-[18px]">expand_more</span>
+        </summary>
+        <div class="ml-4 mt-1 border-l border-sand-border pl-3 py-1 space-y-1">
+          <a href="index.html#gallery" class="block px-3 py-2 rounded-lg text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Step-by-Step Videos</a>
+          <a href="index.html#gallery" class="block px-3 py-2 rounded-lg text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Promo Videos</a>
+          <a href="index.html#step-sheets" class="block px-3 py-2 rounded-lg text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Step-by-Step Guide</a>
+        </div>
+      </details>
+
+      <details class="rounded-xl">
+        <summary class="list-none cursor-pointer px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light flex items-center justify-between">
+          Functions
+          <span class="material-symbols-outlined text-[18px]">expand_more</span>
+        </summary>
+        <div class="ml-4 mt-1 border-l border-sand-border pl-3 py-1 space-y-1">
+          <a href="index.html#contact" class="block px-3 py-2 rounded-lg text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Corporate Functions</a>
+          <a href="index.html#contact" class="block px-3 py-2 rounded-lg text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Private Functions</a>
+          <a href="index.html#contact" class="block px-3 py-2 rounded-lg text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Venues</a>
+        </div>
+      </details>
     </div>
   </header>
 
@@ -495,14 +533,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
         
         <div class="space-y-4 md:col-span-2">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-xl bg-sand-border text-chocolate-brown flex items-center justify-center font-display text-body-lg font-bold">
-              ★
-            </div>
-            <div>
-              <span class="font-display text-headline-sm text-warm-cream tracking-wide block leading-none">Polebarn Line Dancers</span>
-              <span class="font-body text-label-sm tracking-widest uppercase text-sand-border">Country Hall Community</span>
-            </div>
+          <div class="flex items-center">
+            <img src="polebarn-dancers-logo-turquoise.png" alt="The Polebarn Dancers" class="h-24 w-auto max-w-[240px] object-contain">
           </div>
           <p class="font-body text-body-sm text-warm-cream max-w-sm leading-relaxed">
             A welcoming, friendly country dance community celebrating line dancing, music, health, and good neighbors. From complete beginners to seasoned boots!

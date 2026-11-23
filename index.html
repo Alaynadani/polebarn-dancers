@@ -119,14 +119,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
       
       <!-- Brand Logo -->
-      <a href="index.html" class="flex items-center gap-3 group">
-        <div class="w-12 h-12 rounded-xl bg-chocolate-brown text-sand-border flex items-center justify-center border-2 border-sand-border shadow-inner group-hover:scale-105 transition-transform">
-          <span class="material-symbols-outlined text-headline-sm text-sand-border">star</span>
-        </div>
-        <div class="flex flex-col">
-          <span class="font-display text-headline-md text-chocolate-brown tracking-wide leading-none">Polebarn</span>
-          <span class="font-body text-label-sm font-semibold tracking-widest uppercase text-chocolate-brown">Line Dancers</span>
-        </div>
+      <a href="index.html" class="flex items-center gap-2 group" aria-label="Polebarn Dancers home">
+        <img src="polebarn-dancers-logo-turquoise.png" alt="The Polebarn Dancers" class="h-14 w-auto max-w-[190px] object-contain group-hover:scale-105 transition-transform">
       </a>
 
       <!-- Desktop Nav -->
@@ -134,10 +128,34 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <a href="index.html" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown bg-sand-border/50 border border-sand-border">Home</a>
         <a href="#about" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors">About Us</a>
         <a href="calendar.html" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors">Dance Calendar</a>
-        <a href="#about" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors">Learn to Dance</a>
-        <a href="#gallery" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors">Gallery</a>
-        <a href="#community" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors">Community</a>
-        <a href="#contact" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors">Contact</a>
+
+        <div class="relative group">
+          <button type="button" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors flex items-center gap-1" aria-haspopup="true">
+            Learn to Dance
+            <span class="material-symbols-outlined text-[16px] transition-transform group-hover:rotate-180">expand_more</span>
+          </button>
+          <div class="absolute left-0 top-full pt-2 hidden group-hover:block group-focus-within:block z-50">
+            <div class="w-56 rounded-2xl border border-sand-border bg-warm-cream shadow-xl p-2">
+              <a href="#gallery" class="block px-3 py-2.5 rounded-xl text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Step-by-Step Videos</a>
+              <a href="#gallery" class="block px-3 py-2.5 rounded-xl text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Promo Videos</a>
+              <a href="#step-sheets" class="block px-3 py-2.5 rounded-xl text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Step-by-Step Guide</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative group">
+          <button type="button" class="px-3.5 py-2 rounded-full font-label text-label-sm font-semibold text-chocolate-brown hover:bg-sand-light transition-colors flex items-center gap-1" aria-haspopup="true">
+            Functions
+            <span class="material-symbols-outlined text-[16px] transition-transform group-hover:rotate-180">expand_more</span>
+          </button>
+          <div class="absolute left-0 top-full pt-2 hidden group-hover:block group-focus-within:block z-50">
+            <div class="w-56 rounded-2xl border border-sand-border bg-warm-cream shadow-xl p-2">
+              <a href="#contact" class="block px-3 py-2.5 rounded-xl text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Corporate Functions</a>
+              <a href="#contact" class="block px-3 py-2.5 rounded-xl text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Private Functions</a>
+              <a href="#contact" class="block px-3 py-2.5 rounded-xl text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Venues</a>
+            </div>
+          </div>
+        </div>
       </nav>
 
       <!-- Action CTA Buttons -->
@@ -158,14 +176,34 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     </div>
 
     <!-- Mobile Nav Dropdown -->
-    <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-6 bg-warm-cream border-t border-sand-border space-y-2">
+    <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-6 bg-warm-cream border-t border-sand-border space-y-1">
       <a href="index.html" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-semibold bg-sand-border/40 text-chocolate-brown">Home</a>
       <a href="#about" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light">About Us</a>
       <a href="calendar.html" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light">Dance Calendar</a>
-      <a href="#about" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light">Learn to Line Dance</a>
-      <a href="#gallery" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light">Photo &amp; Video Gallery</a>
-      <a href="#community" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light">Community</a>
-      <a href="#contact" class="block px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light">Contact Us</a>
+
+      <details class="rounded-xl">
+        <summary class="list-none cursor-pointer px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light flex items-center justify-between">
+          Learn to Dance
+          <span class="material-symbols-outlined text-[18px]">expand_more</span>
+        </summary>
+        <div class="ml-4 mt-1 border-l border-sand-border pl-3 py-1 space-y-1">
+          <a href="#gallery" class="block px-3 py-2 rounded-lg text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Step-by-Step Videos</a>
+          <a href="#gallery" class="block px-3 py-2 rounded-lg text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Promo Videos</a>
+          <a href="#step-sheets" class="block px-3 py-2 rounded-lg text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Step-by-Step Guide</a>
+        </div>
+      </details>
+
+      <details class="rounded-xl">
+        <summary class="list-none cursor-pointer px-4 py-2.5 rounded-xl font-label text-label-lg font-medium text-chocolate-brown hover:bg-sand-light flex items-center justify-between">
+          Functions
+          <span class="material-symbols-outlined text-[18px]">expand_more</span>
+        </summary>
+        <div class="ml-4 mt-1 border-l border-sand-border pl-3 py-1 space-y-1">
+          <a href="#contact" class="block px-3 py-2 rounded-lg text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Corporate Functions</a>
+          <a href="#contact" class="block px-3 py-2 rounded-lg text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Private Functions</a>
+          <a href="#contact" class="block px-3 py-2 rounded-lg text-body-sm font-semibold text-chocolate-brown hover:bg-sand-light">Venues</a>
+        </div>
+      </details>
     </div>
   </header>
 
@@ -179,7 +217,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="lg:col-span-6 space-y-6 text-left">
             <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-chocolate-brown text-warm-cream text-label-sm font-bold uppercase tracking-wider">
               <span class="material-symbols-outlined text-body-md text-sand-border">music_note</span>
-              <span>Welcoming Country Dance Hall Community</span>
+              <span>Welcoming Country Dance Community</span>
             </div>
 
             <h1 class="font-display text-display-lg text-chocolate-brown leading-tight text-balance">
@@ -211,11 +249,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </div>
               <div class="flex items-center gap-1.5">
                 <span class="material-symbols-outlined text-chocolate-brown text-body-md">footprint</span>
-                <span>Beginner Walk-Throughs</span>
+                <span>Beginner Walk-Ins </span>
               </div>
               <div class="flex items-center gap-1.5">
                 <span class="material-symbols-outlined text-denim-blue text-body-md">diversity_3</span>
-                <span>All Ages &amp; Levels</span>
+                <span>Ages 10+ &amp; All Levels</span>
               </div>
             </div>
           </div>
@@ -229,16 +267,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <!-- Floating Hall Badge -->
               <div class="absolute bottom-5 left-5 right-5 bg-warm-cream/95 backdrop-blur-md rounded-2xl p-4 border border-sand-border flex items-center justify-between gap-4 shadow-lg">
                 <div class="flex items-center gap-3">
-                  <div class="w-10 h-10 rounded-full bg-chocolate-brown text-warm-cream flex items-center justify-center font-display text-body-lg font-bold">
-                    â˜…
-                  </div>
+                  
                   <div>
-                    <h2 class="font-headline text-headline-sm font-bold text-chocolate-brown">Friday &amp; Saturday Socials</h2>
-                    <p class="font-body text-body-sm text-chocolate-brown">Walk-in lessons at 7:15 PM â€¢ Open dancing until 10:30 PM</p>
+                    <h2 class="font-headline text-headline-sm font-bold text-chocolate-brown">Lessons, Open Dances, Venues &amp; Private Lessons</h2>
+                    <p class="font-body text-body-sm text-chocolate-brown">Walk-in lessons available for beginners • Open dancing for all skill levels</p>
                   </div>
                 </div>
                 <span class="inline-flex px-3 py-1 rounded-full bg-dusty-turquoise text-white font-label text-label-sm font-semibold whitespace-nowrap">
-                  Just $10
+                  Starting at $5
                 </span>
               </div>
             </div>
@@ -255,10 +291,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
           <div>
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-chocolate-brown text-warm-cream font-bold text-label-sm uppercase tracking-wider mb-2">
-              <span>â˜…</span><span>Get Out on the Floor</span><span>â˜…</span>
+              <span></span><span>Get Out on the Floor</span><span></span>
             </div>
-            <h2 class="font-display text-headline-lg text-chocolate-brown">Upcoming Line Dances &amp; Events</h2>
-            <p class="font-body text-body-md text-chocolate-brown mt-1">Catch our next country social, beginner boot-camp, or workshop night!</p>
+            <h2 class="font-display text-headline-lg text-chocolate-brown"> Line Dances &amp; Events</h2>
+            <p class="font-body text-body-md text-chocolate-brown mt-1">Catch our next country social, beginner class, or improver night!</p>
           </div>
           <a href="calendar.html" class="inline-flex items-center gap-1.5 font-label text-label-md font-bold text-dusty-turquoise hover:text-[#386F70] underline-offset-4 hover:underline">
             <span>View Full Monthly Calendar</span>
@@ -274,22 +310,22 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <div class="flex items-start justify-between gap-3 mb-4">
                 <div class="flex items-center gap-3">
                   <div class="w-12 h-12 rounded-xl bg-chocolate-brown text-warm-cream flex flex-col items-center justify-center text-center">
-                    <span class="font-display text-label-sm uppercase tracking-wider text-sand-border font-bold">FRI</span>
-                    <span class="font-display text-headline-sm leading-none text-white">21</span>
+                    <span class="font-display text-label-sm uppercase tracking-wider text-sand-border font-bold">MON</span>
+                    <span class="font-display text-headline-sm leading-none text-white">23</span>
                   </div>
                   <div>
                     <span class="inline-block px-2.5 py-0.5 rounded-full font-label text-label-sm font-bold bg-chocolate-brown text-white mb-1">All Levels</span>
-                    <h3 class="font-headline text-headline-sm font-bold text-chocolate-brown group-hover:text-dusty-turquoise transition-colors">Friday Barn Stomp</h3>
+                    <h3 class="font-headline text-headline-sm font-bold text-chocolate-brown group-hover:text-dusty-turquoise transition-colors">Monday Night Beginner Class</h3>
                   </div>
                 </div>
               </div>
               <p class="font-body text-body-sm text-chocolate-brown mb-4 leading-relaxed">
-                Our signature weekly line dance social! Starts with 2 easy beginner walk-throughs followed by open floor requests.
+                Our signature weekly line dance class! Starts with easy beginner walk-throughs step by step, then progresses to dancing along with music.
               </p>
               <div class="space-y-1.5 font-body text-body-sm text-chocolate-brown mb-6">
-                <div class="flex items-center gap-2"><span class="material-symbols-outlined text-dusty-turquoise text-body-md">schedule</span> 7:00 PM â€“ 10:30 PM</div>
-                <div class="flex items-center gap-2"><span class="material-symbols-outlined text-dusty-turquoise text-body-md">location_on</span> Main Polebarn Dance Floor</div>
-                <div class="flex items-center gap-2"><span class="material-symbols-outlined text-denim-blue text-body-md">payments</span> $10 at door (Cash or Venmo)</div>
+                <div class="flex items-center gap-2"><span class="material-symbols-outlined text-dusty-turquoise text-body-md">schedule</span> 6:00 PM 8:00 PM</div>
+                <div class="flex items-center gap-2"><span class="material-symbols-outlined text-dusty-turquoise text-body-md">location_on</span> Northern Lanes Bowling Alley</div>
+                <div class="flex items-center gap-2"><span class="material-symbols-outlined text-denim-blue text-body-md">payments</span> $5 at door (cash only)</div>
               </div>
             </div>
             <div class="pt-3 border-t border-sand-border flex items-center justify-between font-label text-label-sm font-semibold">
@@ -314,12 +350,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 </div>
               </div>
               <p class="font-body text-body-sm text-chocolate-brown mb-4 leading-relaxed">
-                Dedicated slow-pace workshop for absolute beginners. We break down the grapevine, jazz box, coaster step, and turns!
+                Dedicated slow-pace workshop for absolute beginners. We break down each step and provide a supportive environment for learning.
               </p>
               <div class="space-y-1.5 font-body text-body-sm text-chocolate-brown mb-6">
-                <div class="flex items-center gap-2"><span class="material-symbols-outlined text-dusty-turquoise text-body-md">schedule</span> 6:30 PM â€“ 8:00 PM</div>
-                <div class="flex items-center gap-2"><span class="material-symbols-outlined text-dusty-turquoise text-body-md">location_on</span> Polebarn Annex Studio</div>
-                <div class="flex items-center gap-2"><span class="material-symbols-outlined text-denim-blue text-body-md">payments</span> $8 per dancer</div>
+                <div class="flex items-center gap-2"><span class="material-symbols-outlined text-dusty-turquoise text-body-md">schedule</span> 6:00PM - 7:30 PM</div>
+                <div class="flex items-center gap-2"><span class="material-symbols-outlined text-dusty-turquoise text-body-md">location_on</span> 702 Bar </div>
+                <div class="flex items-center gap-2"><span class="material-symbols-outlined text-denim-blue text-body-md">payments</span> $5 per dancer (cash only)</div>
               </div>
             </div>
             <div class="pt-3 border-t border-sand-border flex items-center justify-between font-label text-label-sm font-semibold">
@@ -334,22 +370,22 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <div class="flex items-start justify-between gap-3 mb-4">
                 <div class="flex items-center gap-3">
                   <div class="w-12 h-12 rounded-xl bg-chocolate-brown text-warm-cream flex flex-col items-center justify-center text-center">
-                    <span class="font-display text-label-sm uppercase tracking-wider text-sand-border font-bold">SAT</span>
-                    <span class="font-display text-headline-sm leading-none text-white">29</span>
+                    <span class="font-display text-label-sm uppercase tracking-wider text-sand-border font-bold">FRI</span>
+                    <span class="font-display text-headline-sm leading-none text-white">28</span>
                   </div>
                   <div>
-                    <span class="inline-block px-2.5 py-0.5 rounded-full font-label text-label-sm font-bold bg-chocolate-brown text-white mb-1">Community Social</span>
-                    <h3 class="font-headline text-headline-sm font-bold text-chocolate-brown group-hover:text-dusty-turquoise transition-colors">Country Potluck Dance</h3>
+                    <span class="inline-block px-2.5 py-0.5 rounded-full font-label text-label-sm font-bold bg-chocolate-brown text-white mb-1">All Levels</span>
+                    <h3 class="font-headline text-headline-sm font-bold text-chocolate-brown group-hover:text-dusty-turquoise transition-colors">Improver Class</h3>
                   </div>
                 </div>
               </div>
               <p class="font-body text-body-sm text-chocolate-brown mb-4 leading-relaxed">
-                Bring a snack or dessert to share! Country classics, 90s line dance favorites, and modern energetic tracks all night.
+                Set aside for those wanting to improve their dancing and enjoy a fewhours of socialization. Open to all skill levels. We start off with some warm up dances and advance from there. 
               </p>
               <div class="space-y-1.5 font-body text-body-sm text-chocolate-brown mb-6">
-                <div class="flex items-center gap-2"><span class="material-symbols-outlined text-dusty-turquoise text-body-md">schedule</span> 6:00 PM â€“ 10:30 PM</div>
-                <div class="flex items-center gap-2"><span class="material-symbols-outlined text-dusty-turquoise text-body-md">location_on</span> Main Polebarn Dance Floor</div>
-                <div class="flex items-center gap-2"><span class="material-symbols-outlined text-denim-blue text-body-md">payments</span> $10 Entry (Includes Soft Drinks)</div>
+                <div class="flex items-center gap-2"><span class="material-symbols-outlined text-dusty-turquoise text-body-md">schedule</span> 11:30 - 1:00 PM</div>
+                <div class="flex items-center gap-2"><span class="material-symbols-outlined text-dusty-turquoise text-body-md">location_on</span> My Alibi Bar &amp Grill</div>
+                <div class="flex items-center gap-2"><span class="material-symbols-outlined text-denim-blue text-body-md">payments</span> $5 Entry (cash only)</div>
               </div>
             </div>
             <div class="pt-3 border-t border-sand-border flex items-center justify-between font-label text-label-sm font-semibold">
@@ -391,7 +427,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
             
             <h2 class="font-display text-headline-lg text-chocolate-brown leading-tight">
-              More Than Just Dancing â€” It&#39;s About Community &amp; Joy
+              More Than Just Dancing It&#39;s About Community &amp; Joy
             </h2>
 
             <p class="font-body text-body-md text-chocolate-brown leading-relaxed">
@@ -435,7 +471,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <span>Learn How to Get Started</span>
                 <span class="material-symbols-outlined text-body-md">arrow_forward</span>
               </a>
-              <span class="font-body text-body-sm text-chocolate-brown">Lead Instructors: Cody &amp; Brenda Miller</span>
+              <span class="font-body text-body-sm text-chocolate-brown">Lead Instructors: Rich &amp; April Clipper</span>
             </div>
 
           </div>
@@ -450,7 +486,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         
         <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-chocolate-brown text-warm-cream font-bold text-label-sm uppercase tracking-wider">
-            <span>â˜…</span><span>Beginner Guide</span><span>â˜…</span>
+            <span></span><span>Beginner Guide</span><span></span>
           </div>
           <h2 class="font-display text-display-lg text-chocolate-brown">
             Two Left Feet? No Problem!
@@ -478,7 +514,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
             <h3 class="font-headline text-headline-sm font-bold text-chocolate-brown">No Partner Needed</h3>
             <p class="font-body text-body-sm text-chocolate-brown leading-relaxed text-balance">
-              Line dancing is performed solo in unified rows. Come by yourself, bring a friend, or gather a whole crewâ€”everyone dances together!
+              Line dancing is performed solo in unified rows. Come by yourself, bring a friend, or gather a whole crew everyone dances together!
             </p>
           </div>
 
@@ -486,19 +522,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div class="w-12 h-12 mx-auto rounded-full bg-chocolate-brown text-warm-cream flex items-center justify-center">
               <span class="material-symbols-outlined text-headline-md">school</span>
             </div>
-            <h3 class="font-headline text-headline-sm font-bold text-chocolate-brown">Free Walk-Throughs</h3>
+            <h3 class="font-headline text-headline-sm font-bold text-chocolate-brown"> Walk-Throughs</h3>
             <p class="font-body text-body-sm text-chocolate-brown leading-relaxed text-balance">
-              Every dance night opens with 15â€“30 minutes of slow count instruction. We teach every step with no music first.
+              Every dance night opens with 15–30 minutes of slow count instruction. We teach every step with no music first.
             </p>
           </div>
 
-          <div class="bg-sand-light border border-sand-border rounded-2xl p-6 text-center space-y-3">
+          <div id="step-sheets" class="bg-sand-light border border-sand-border rounded-2xl p-6 text-center space-y-3 scroll-mt-28">
             <div class="w-12 h-12 mx-auto rounded-full bg-chocolate-brown text-warm-cream flex items-center justify-center">
               <span class="material-symbols-outlined text-headline-md">download</span>
             </div>
             <h3 class="font-headline text-headline-sm font-bold text-chocolate-brown">Free Step Sheets</h3>
             <p class="font-body text-body-sm text-chocolate-brown leading-relaxed text-balance">
-              Practice at home! We provide step-by-step PDF choreography sheets and video links for every dance taught.
+              Practice at home! We provide step-by-step PDF choreography sheets and video links for dances taught.
             </p>
           </div>
 
@@ -521,7 +557,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
           <div>
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-chocolate-brown text-warm-cream font-bold text-label-sm uppercase tracking-wider mb-2">
-              <span>â˜…</span><span>Moments &amp; Memories</span><span>â˜…</span>
+              <span></span><span>Moments &amp; Memories</span><span></span>
             </div>
             <h2 class="font-display text-headline-lg text-chocolate-brown">
               Boots on the Dance Floor
@@ -540,7 +576,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="group relative rounded-2xl overflow-hidden border-2 border-sand-border shadow-sm">
             <img src="assets/images/friday night stomp.png" alt="Line dancing group in formation" class="w-full h-64 object-cover object-center group-hover:scale-105 transition-transform duration-300">
             <div class="absolute inset-0 bg-gradient-to-t from-chocolate-brown/80 via-transparent to-transparent flex items-end p-4">
-              <span class="text-warm-cream font-headline text-headline-sm font-bold">Friday Night Stomp Lineup</span>
+              <span class="text-warm-cream font-headline text-headline-sm font-bold">Thursday Night Stomp Lineup</span>
             </div>
           </div>
 
@@ -583,7 +619,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         
         <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-chocolate-brown text-warm-cream font-bold text-label-sm uppercase tracking-wider">
-            <span>â˜…</span><span>Dance Family</span><span>â˜…</span>
+            <span></span><span>Dance Family</span><span></span>
           </div>
           <h2 class="font-display text-display-lg text-chocolate-brown">
             Find Your Dance Family
@@ -672,7 +708,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="lg:col-span-7 bg-warm-cream border border-sand-border rounded-3xl p-8 sm:p-10 shadow-sm space-y-6">
             <div>
               <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-chocolate-brown text-warm-cream font-bold text-label-sm uppercase tracking-wider mb-2">
-                <span>â˜…</span><span>Get in Touch</span><span>â˜…</span>
+                <span></span><span>Get in Touch</span><span></span>
               </div>
               <h2 class="font-display text-headline-lg text-chocolate-brown">Have a Question? Let&#39;s Dance!</h2>
               <p class="font-body text-body-md text-chocolate-brown mt-1">
@@ -702,7 +738,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                   <select class="px-4 py-2.5 rounded-xl bg-white border border-sand-border text-chocolate-brown font-body text-body-sm focus:ring-2 focus:ring-dusty-turquoise focus:outline-none">
                     <option>Beginner Lesson Inquiries</option>
                     <option>Calendar &amp; Upcoming Events</option>
-                    <option>Private Hall Rental / Group Parties</option>
+                    <option>Private Function / Group Parties </option>
+                    <option>Corporate Function</option>
                     <option>Song &amp; Dance Requests</option>
                   </select>
                 </label>
@@ -723,12 +760,40 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="lg:col-span-5 space-y-6">
             
             <div class="bg-warm-cream border border-sand-border rounded-3xl p-6 sm:p-8 space-y-4 shadow-sm">
-              <h3 class="font-headline text-headline-sm font-bold text-chocolate-brown flex items-center gap-2">
-                <span class="material-symbols-outlined text-dusty-turquoise text-headline-sm">pin_drop</span>
-                The Polebarn Dance Hall
-              </h3>
-              <p class="font-body text-body-sm text-warm-cream leading-relaxed">
-                4420 Country Trail Road, Red Barn Grounds<br>
+              <div class="space-y-3">
+                <h3 class="font-headline text-headline-sm font-bold text-chocolate-brown">Dance Locations</h3>
+                <ul class="space-y-4 font-body text-body-sm text-chocolate-brown">
+                  <li class="flex items-start gap-1.5">
+                    <span class="material-symbols-outlined text-dusty-turquoise text-body-md">pin_drop</span>
+                    <div>
+                      <p class="font-semibold">Northern Lanes Bowling Alley</p>
+                      <p class="font-normal text-chocolate-brown/80">1129 E Saginaw Rd, Sanford, MI 48657</p>
+                    </div>
+                  </li>
+                  <li class="flex items-start gap-1.5">
+                    <span class="material-symbols-outlined text-dusty-turquoise text-body-md">pin_drop</span>
+                    <div>
+                      <p class="font-semibold">702 Bar</p>
+                      <p class="font-normal text-chocolate-brown/80">702 Jefferson Ave, Midland, MI 48640</p>
+                    </div>
+                  </li>
+                  <li class="flex items-start gap-1.5">
+                    <span class="material-symbols-outlined text-dusty-turquoise text-body-md">pin_drop</span>
+                    <div>
+                      <p class="font-semibold">My Alibi Bar &amp; Grill</p>
+                      <p class="font-normal text-chocolate-brown/80">2185 S Meridian Rd, Midland, MI 48640</p>
+                    </div>
+                  </li>
+                  <li class="flex items-start gap-1.5">
+                    <span class="material-symbols-outlined text-dusty-turquoise text-body-md">pin_drop</span>
+                    <div>
+                      <p class="font-semibold">Frick&#39;s Sports Bar</p>
+                      <p class="font-normal text-chocolate-brown/80">4408 N Saginaw Rd, Midland, MI 48640</p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+              <p class="font-body text-body-sm text-chocolate-brown leading-relaxed">
                 Ample free gravel parking, air conditioned &amp; heated dance barn.
               </p>
               
@@ -787,14 +852,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
         
         <div class="space-y-4 md:col-span-2">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-xl bg-sand-border text-chocolate-brown flex items-center justify-center font-display text-body-lg font-bold">
-              â˜…
-            </div>
-            <div>
-              <span class="font-display text-headline-sm text-warm-cream tracking-wide block leading-none">Polebarn Line Dancers</span>
-              <span class="font-body text-label-sm tracking-widest uppercase text-sand-border">Country Hall Community</span>
-            </div>
+          <div class="flex items-center">
+            <img src="polebarn-dancers-logo-turquoise.png" alt="The Polebarn Dancers" class="h-24 w-auto max-w-[240px] object-contain">
           </div>
           <p class="font-body text-body-sm text-warm-cream max-w-sm leading-relaxed">
             A welcoming, friendly country dance community celebrating line dancing, music, health, and good neighbors. From complete beginners to seasoned boots!
