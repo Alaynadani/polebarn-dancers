@@ -1,0 +1,82 @@
+.fc {
+  --fc-border-color: #e2d3be;
+  --fc-page-bg-color: #f0e7d8;
+  --fc-neutral-bg-color: #f7f0e6;
+  --fc-today-bg-color: rgba(76, 146, 148, 0.12);
+  --fc-list-event-hover-bg-color: #f0e7d8;
+  color: #493326;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.fc .fc-toolbar-title {
+  color: #493326;
+  font-family: "Rye", sans-serif;
+  font-size: clamp(1.15rem, 3vw, 1.75rem);
+}
+
+.fc .fc-button-primary {
+  background: #493326;
+  border-color: #493326;
+  border-radius: 0.65rem;
+  font-weight: 600;
+}
+
+.fc .fc-button-primary:hover,
+.fc .fc-button-primary:focus {
+  background: #38261c;
+  border-color: #38261c;
+}
+
+.fc .fc-button-primary:disabled {
+  background: #6b5344;
+  border-color: #6b5344;
+}
+
+.fc .fc-daygrid-day-number,
+.fc .fc-col-header-cell-cushion,
+.fc .fc-list-day-text,
+.fc .fc-list-day-side-text {
+  color: #493326;
+  text-decoration: none;
+}
+
+.fc .fc-event {
+  border-radius: 0.35rem;
+  border-width: 0;
+  cursor: pointer;
+  padding: 0.1rem 0.25rem;
+}
+
+.fc .fc-list {
+  border-color: #e2d3be;
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.fc .fc-list-event-title a {
+  color: #493326;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.fc .fc-list-event-time {
+  color: #6b5344;
+}
+
+.fc .fc-list-day-cushion {
+  background: #e2d3be;
+}
+
+.calendar-legend-dot {
+  display: inline-block;
+  width: 0.65rem;
+  height: 0.65rem;
+  margin-right: 0.35rem;
+  border-radius: 9999px;
+  background-color: var(--legend-color);
+}
+
+.event-modal[open] {
+  max-height: min(90vh, 48rem);
+  overflow-y: auto;
+}

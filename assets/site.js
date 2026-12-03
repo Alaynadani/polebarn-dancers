@@ -87,7 +87,27 @@ const contactForm = document.getElementById('contact-form');
 if (contactForm) {
   contactForm.addEventListener('submit', (event) => {
     event.preventDefault();
-    alert('Thank you! Your message has been sent to Brenda & Cody.');
+    const formData = new FormData(contactForm);
+    const name = String(formData.get('name') || '').trim();
+    const email = String(formData.get('email') || '').trim();
+    const phone = String(formData.get('phone') || '').trim();
+    const topic = String(formData.get('topic') || '').trim();
+    const message = String(formData.get('message') || '').trim();
+    const subject = `Website inquiry: ${topic}`;
+    const body = [
+      `Name: ${name}`,
+      `Email: ${email}`,
+      `Phone: ${phone || 'Not provided'}`,
+      `Topic: ${topic}`,
+      '',
+      'Message:',
+      message,
+    ].join('\n');
+    const mailto = `mailto:rclipper@cisco.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+    document.getElementById('contact-form-status').textContent =
+      'Your email app should open with the message addressed to rclipper@cisco.com. Please review and send it there.';
+    window.location.href = mailto;
   });
 }
 
